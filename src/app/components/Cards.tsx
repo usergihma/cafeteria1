@@ -5,7 +5,7 @@ import "./Cards.css";
 import HeartLike from "./HeartLike";
 
 export default function Cards() {
-  const{ConfirmAlert} = useAlert();
+  const{ConfirmAlert, doubleAlert} = useAlert();
   return (
     <section className="cards-section">
       <h1 className="cards-title">CARDÁPIO </h1>
@@ -29,7 +29,7 @@ export default function Cards() {
 
               </div>
               <button className="card-button">
-                 <button className="card-button" onClick={()=> ConfirmAlert()}>comprar : {product.price}</button>
+                 <button className="card-button" onClick={()=> doubleAlert()}>comprar : {product.price}</button>
               </button>
             </div>
           </div>
